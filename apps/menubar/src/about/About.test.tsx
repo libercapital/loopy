@@ -33,8 +33,8 @@ vi.mock("@tauri-apps/plugin-opener", () => ({
 const { About } = await import("./About");
 
 // The two link destinations are the contract — kept in sync with About.tsx.
-const GITHUB_URL = "https://github.com/hgflima/loopy";
-const NPM_URL = "https://www.npmjs.com/package/@hgflima/loopy";
+const GITHUB_URL = "https://github.com/libercapital/loopy";
+const NPM_URL = "https://www.npmjs.com/package/@libercapital/loopy";
 
 /**
  * Render + let the async `getVersion()` state update settle inside `act`, so

@@ -32,7 +32,7 @@ Requer **Node ≥ 22.13** (a telemetria usa `node:sqlite`).
 Pelo npm (o CLI publicado):
 
 ```
-npm install -g @hgflima/loopy
+npm install -g @libercapital/loopy
 ```
 
 Do código-fonte:

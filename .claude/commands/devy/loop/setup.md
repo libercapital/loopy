@@ -15,7 +15,7 @@ Depois que a skill salvar o `loopy.yml`, complete o setup do repo:
    `references/preflight.md` da skill (lockfile presente, harness `.claude/`
    commitado se os prompts usam `/devy:*`, lint ignorando `.claude/` e
    `.worktrees/`).
-3. **Validação final**: rode `npx -y @hgflima/loopy@latest . --dry-run` e
+3. **Validação final**: rode `npx -y @libercapital/loopy@latest . --dry-run` e
    reporte tasks encontradas, camadas do DAG e concorrência efetiva.
 4. **Sugira o commit**: liste os arquivos que precisam estar commitados para o
    run (o motor exige parent limpo): `scripts/loopy-cleanup.sh`, `.gitignore`,

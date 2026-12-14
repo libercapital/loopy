@@ -9,9 +9,9 @@
     {
       "identifier": "opener:allow-open-url",
       "allow": [
-        { "url": "https://github.com/hgflima/loopy" },
-        { "url": "https://github.com/hgflima/loopy/*" },
-        { "url": "https://www.npmjs.com/package/@hgflima/loopy" }
+        { "url": "https://github.com/libercapital/loopy" },
+        { "url": "https://github.com/libercapital/loopy/*" },
+        { "url": "https://www.npmjs.com/package/@libercapital/loopy" }
       ]
     }
   ]

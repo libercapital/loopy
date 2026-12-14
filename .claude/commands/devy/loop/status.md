@@ -14,7 +14,7 @@ Reporte o status do loop no diretório corrente. Todos os artefatos vivem no
    task corrente, step corrente. É o que o resume usa.
 3. **Git** — `git worktree list` + branches de task vivas: worktree presente
    sem checkpoint = possível órfão de um crash.
-4. **Processo** — há um loopy vivo? (`pgrep -f "@hgflima/loopy"` e, se em
+4. **Processo** — há um loopy vivo? (`pgrep -f "@libercapital/loopy"` e, se em
    herdr, `herdr pane list` procurando o pane do loop).
 5. **Telemetria** — se `.db/telemetry.db` existir, resuma por SQL read-only
    (`sqlite3 .db/telemetry.db`): tasks por status, custo somado
@@ -35,7 +35,7 @@ houver telemetria).
   parou. Se a pausa veio de um step de cleanup/merge quebrado, inspecione o
   worktree preservado (`keep_worktree: true`) antes de retomar.
 - **Limpar órfãos**: worktree/branch sem checkpoint correspondente —
-  `npx -y @hgflima/loopy@latest --clean [task-id]` (teardown de worktree +
+  `npx -y @libercapital/loopy@latest --clean [task-id]` (teardown de worktree +
   branch + checkpoint). Confirme com o usuário antes: é destrutivo para o
   trabalho não-merjado daquela task.
 

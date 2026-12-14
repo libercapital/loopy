@@ -14,7 +14,7 @@ description: >-
 
 # loopy — setup interativo do loopy.yml
 
-Esta skill configura o **loopy** (`@hgflima/loopy`), um motor de loop agêntico
+Esta skill configura o **loopy** (`@libercapital/loopy`), um motor de loop agêntico
 config-driven via ACP: para cada task pendente de um backlog, ele executa o
 `pipeline` declarado no `loopy.yml` (worktree isolado → agente implementa até
 os checks passarem → revisão → commit → reconciliação do parent dentro do
@@ -137,7 +137,7 @@ conversa até lá.
 3. Valide com dry-run (zero escrita, resolve pipeline + DAG):
 
    ```bash
-   npx -y @hgflima/loopy@latest . --dry-run
+   npx -y @libercapital/loopy@latest . --dry-run
    ```
 
    O dry-run pega: yml inválido (schema zod), 0 tasks parseadas, deps órfãs,
