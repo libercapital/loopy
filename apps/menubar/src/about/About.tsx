@@ -22,8 +22,8 @@ import "./About.css";
 /** Reuses the root package `description` as PT copy (spec §Decisões). */
 const TAGLINE = "Motor de loop agêntico config-driven via ACP";
 const AUTHOR = "Henrique Lima";
-const GITHUB_URL = "https://github.com/hgflima/loopy";
-const NPM_URL = "https://www.npmjs.com/package/@hgflima/loopy";
+const GITHUB_URL = "https://github.com/libercapital/loopy";
+const NPM_URL = "https://www.npmjs.com/package/@libercapital/loopy";
 
 interface AboutLink {
   readonly label: string;

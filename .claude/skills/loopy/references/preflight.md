@@ -17,14 +17,14 @@ O yml gerado usa features recentes (`concurrency: auto`, `metrics:` sem
 `report`). Confirme o que o `npx` vai resolver:
 
 ```bash
-npx -y @hgflima/loopy@latest --version
+npx -y @libercapital/loopy@latest --version
 ```
 
 Atenção a dois desalinhamentos conhecidos:
 
 - **`npm link` local**: se `which loopy` aponta para um link do dist local
   (máquina de desenvolvimento do motor), a versão reportada pode mentir e o
-  binário pode estar stale. Prefira sempre `npx -y @hgflima/loopy@latest`
+  binário pode estar stale. Prefira sempre `npx -y @libercapital/loopy@latest`
   explícito nos comandos que você sugerir.
 - **npm atrás do source**: se o projeto-alvo é o próprio repo do motor, o
   source local pode ter features que o npm publicado ainda não tem — nesse
@@ -45,9 +45,9 @@ autentica**, e grava o cache de capabilities usado pelos campos
 `mode`/`model`/`effort` (dialeto literal, muda por versão do adapter):
 
 ```bash
-npx -y @hgflima/loopy@latest probe-agent --json --command npx -y @agentclientprotocol/claude-agent-acp@0.59.0
-npx -y @hgflima/loopy@latest probe-agent --json --command npx -y @agentclientprotocol/codex-acp
-npx -y @hgflima/loopy@latest probe-agent --json --command opencode acp
+npx -y @libercapital/loopy@latest probe-agent --json --command npx -y @agentclientprotocol/claude-agent-acp@0.59.0
+npx -y @libercapital/loopy@latest probe-agent --json --command npx -y @agentclientprotocol/codex-acp
+npx -y @libercapital/loopy@latest probe-agent --json --command opencode acp
 ```
 
 `--command` consome o resto da linha (o argv do adapter é opaco), por isso vem

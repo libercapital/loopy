@@ -7,12 +7,12 @@
   "author": "Henrique Lima <hgflima@gmail.com>",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/hgflima/loopy.git"
+    "url": "git+https://github.com/libercapital/loopy.git"
   },
   "bugs": {
-    "url": "https://github.com/hgflima/loopy/issues"
+    "url": "https://github.com/libercapital/loopy/issues"
   },
-  "homepage": "https://github.com/hgflima/loopy#readme",
+  "homepage": "https://github.com/libercapital/loopy#readme",
   "bin": {
     "loopy": "dist/index.js"
   },

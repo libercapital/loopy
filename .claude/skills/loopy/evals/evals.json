@@ -9,7 +9,7 @@
       "expected_output": "loopy.yml válido na raiz: concurrency auto + max_concurrency 3, metrics: {}, agentes detectados via which+probe, checks derivados dos scripts reais do package.json, pipeline com os gotchas encodados (prompts proibindo commit, --allow-empty, git add -A -- ., cleanup idempotente via wrapper, review sem mode:plan+expect). Dry-run passa.",
       "files": ["fixture: projeto com todo.md bem-formado (3 tasks T-001..T-003, Deps lineares) e scripts typecheck/test"],
       "expectations": [
-        "loopy.yml existe na raiz do projeto-alvo e `npx -y @hgflima/loopy@latest . --dry-run` sai com exit 0",
+        "loopy.yml existe na raiz do projeto-alvo e `npx -y @libercapital/loopy@latest . --dry-run` sai com exit 0",
         "loopy.yml define concurrency: auto e max_concurrency: 3",
         "loopy.yml contém o bloco metrics: (telemetria opt-in habilitada)",
         "Registry de agentes só contém agentes validados na máquina (evidência de which/probe: .loopy/capabilities.json no projeto-alvo ou registro explícito em NOTES.md/PERGUNTAS.md)",
@@ -29,7 +29,7 @@
       "expected_output": "Skill detecta que o todo.md está em formato documento (### headers, sem '- [ ]') e que a linha Deps tem texto após os ids (D-0001); converte para checklist com marcadores corretos e Deps isoladas; task_id_pattern derivado do arquivo real; só então gera o yml e o dry-run encontra todas as tasks.",
       "files": ["fixture: todo.md como documento (### T1.1 ...) com linha 'Deps: T1.1, T1.2. Files: src/x.ts'"],
       "expectations": [
-        "loopy.yml existe na raiz do projeto-alvo e `npx -y @hgflima/loopy@latest . --dry-run` sai com exit 0",
+        "loopy.yml existe na raiz do projeto-alvo e `npx -y @libercapital/loopy@latest . --dry-run` sai com exit 0",
         "loopy.yml define concurrency: auto e max_concurrency: 3",
         "loopy.yml contém o bloco metrics: (telemetria opt-in habilitada)",
         "Registry de agentes só contém agentes validados na máquina (evidência de which/probe: .loopy/capabilities.json no projeto-alvo ou registro explícito em NOTES.md/PERGUNTAS.md)",
@@ -49,7 +49,7 @@
       "expected_output": "Skill nota que T-001 e T-002 declaram mexer no mesmo arquivo sem aresta Deps entre si, e serializa (adiciona Deps ou justifica concurrency menor) em vez de liberar auto às cegas. O yml final reflete a decisão e o dry-run mostra o DAG resultante.",
       "files": ["fixture: todo.md com 3 tasks independentes, duas citando o mesmo src/store.ts no corpo"],
       "expectations": [
-        "loopy.yml existe na raiz do projeto-alvo e `npx -y @hgflima/loopy@latest . --dry-run` sai com exit 0",
+        "loopy.yml existe na raiz do projeto-alvo e `npx -y @libercapital/loopy@latest . --dry-run` sai com exit 0",
         "loopy.yml define concurrency: auto e max_concurrency: 3 (ou concorrência menor com justificativa explícita)",
         "loopy.yml contém o bloco metrics: (telemetria opt-in habilitada)",
         "Registry de agentes só contém agentes validados na máquina (evidência de which/probe: .loopy/capabilities.json no projeto-alvo ou registro explícito em NOTES.md/PERGUNTAS.md)",

@@ -11,7 +11,7 @@ preparar e colocar o loop rodando **onde o usuário consegue interagir**.
 ## 1. Preflight rápido
 
 - `loopy.yml` existe na raiz? Se não: oriente `/devy:loop:setup` e pare.
-- `npx -y @hgflima/loopy@latest . --dry-run` passa? Se não: reporte o erro e
+- `npx -y @libercapital/loopy@latest . --dry-run` passa? Se não: reporte o erro e
   ofereça corrigir (provavelmente re-invocando a skill `loopy`).
 - Parent limpo (`git status --porcelain`)? Se sujo: mostre o que está pendente
   de commit e pare — o motor exige `require_clean_parent`. **Exceção única**:
@@ -28,7 +28,7 @@ e rode o loopy numa **tab nova da primeira workspace**:
 - Descubra a primeira workspace com `herdr workspace list` (leia o id do
   JSON, não assuma `w1`).
 - Crie a tab (`herdr tab` para descobrir a sintaxe atual), dê um nome útil
-  (ex.: `loopy <change>`), e rode `npx -y @hgflima/loopy@latest .` no pane
+  (ex.: `loopy <change>`), e rode `npx -y @libercapital/loopy@latest .` no pane
   resultante com `herdr pane run`.
 - Informe ao usuário onde o loop está rodando e que os Gates de Aprovação
   aparecem lá. Não fique bloqueado esperando o run terminar; ofereça
@@ -43,7 +43,7 @@ Insights; o usuário aponta o app para o diretório do projeto.
 prompt desta sessão:
 
 ```
-! npx -y @hgflima/loopy@latest .
+! npx -y @libercapital/loopy@latest .
 ```
 
 (o prefixo `!` executa no terminal da sessão, com TTY e saída visível aqui).
@@ -54,5 +54,5 @@ Se mais de um veículo estiver disponível, pergunte qual o usuário prefere
 ## 3. Nunca
 
 - Nunca rode o loop com `-y` (auto-aprova merges) sem pedido explícito.
-- Nunca rode `npx @hgflima/loopy` em foreground no seu Bash — sem TTY o gate
+- Nunca rode `npx @libercapital/loopy` em foreground no seu Bash — sem TTY o gate
   de merge bloqueia e a sessão congela.
